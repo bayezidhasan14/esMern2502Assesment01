@@ -1,4 +1,7 @@
 node_modules/
 .env
-*.sqlite
+data/
 *.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
